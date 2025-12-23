@@ -1,0 +1,199 @@
+
+ .shop_name{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    font-family: "Sekuya", system-ui;
+} 
+
+.menu{
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 10px; 
+    box-shadow: 0px 2px 2px 2px rgb(0, 0, 0);  
+    border-radius: 20px; 
+    
+}
+.menu li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+
+}
+.menu li a:hover{
+    color: red;
+}
+body{
+    background-color: rgb(255, 255, 255);
+     font-family:"poppins",sans-serif;
+    /* font-family: 'Inter', sans-serif; */
+   
+}
+
+.poster{
+    width: 100%;
+    height: 55vh;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.poster img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: opacity 1.5s ease-in-out;
+
+}
+.contenner{
+    display:grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+    padding: 100px;
+    
+    
+}
+.card{
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 400px;
+    margin: 10px;
+    border-radius: 25px;
+    padding: 5px;
+    box-shadow: 0 4px 20px ;
+    transition: 0.3s;    
+}
+.card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 15px 30px rgb(255, 7, 7);
+}
+.card img{
+    width:300px;
+    height: 200px; 
+    object-fit: cover;
+    transition: 0.4s ease;
+     
+}
+.card:hover img{
+   transform: scale(1.2);
+}
+.card_body{
+    padding: 2px 0;
+}
+.card_title{
+    font-size: 30px;
+}
+.price{
+    font-size: 25px; 
+    color: rgb(70, 255, 28);
+    font-weight: bold;
+}
+.btn{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(69, 242, 95);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+}
+.btn:hover{
+    color: rgb(255, 0, 0);
+}
+
+.end{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 200px;
+    padding: 10px 120px;
+}
+.detail{
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    list-style: none; 
+    text-decoration: none;
+}
+.end .detail .Shop_Info{
+    font-size: 50px;
+    font-weight: bold;
+}
+.detail li a{
+    text-decoration: none;
+    color: rgb(11, 11, 11);
+}
+.detail li a:hover{
+    color: red;
+}
+.end .Location_Shop h2{
+    font-size: 50px;
+    font-weight: bold;
+}
+.end .Location_Shop p{
+    font-size: 25px;
+    font-weight: bold;
+}
+.end .Contact_shop h2{
+    font-size: 50px;
+    font-weight: bold;
+}
+.end .Contact_shop p{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+
+
+
+.icon-row {
+   width: 100%;
+   background-color: #ffffff;
+   margin-top: 100px;
+}
+
+.main-icon-row{
+    width: 70%;
+    margin: auto;
+    padding: auto;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: #ffffff;
+    justify-content: space-between;
+}
+
+.icon-card {
+    text-align: center;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 200px;
+    transition: background 0.2a;
+    cursor: pointer;
+     box-shadow: 0px 1px 1px 1px rgb(89, 89, 89);  
+}
+
+.icon-card:hover{
+    background-color: #e3e0e0;
+}
+
+.icon {
+    font-size: 40px;
+    color: #FFA500;
+    margin-bottom: 10px;
+}
+h3 {
+    margin: 10px 0;
+    font-size: 25px;
+}
+
+.p_card {
+    font-size: 18px;
+    color: #555;
+}
